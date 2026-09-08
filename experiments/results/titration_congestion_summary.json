@@ -1,0 +1,275 @@
+{
+  "description": "Effect-size titration in the coordination game, the game the recommendation exists for. Same construction as the social-dilemma titration with the game swapped; four procedures on identical pairs.",
+  "provenance": {
+    "generated_utc": "2026-09-05T15:02:41+00:00",
+    "script": "run_titration_congestion.py",
+    "script_sha256_16": "787bfbdddf8c533b",
+    "gamebrains_commit": "b01cdd7",
+    "libraries": {
+      "python": "3.11.9",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "statsmodels": "0.14.6",
+      "sklearn": "1.9.0",
+      "torch": "2.12.1+cpu"
+    }
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "rounds": 12000,
+  "burn_in": 8000,
+  "pairs_per_seed": 20,
+  "couplings": [
+    0.0,
+    0.01,
+    0.02,
+    0.04,
+    0.08,
+    0.16,
+    0.32
+  ],
+  "alpha": 0.05,
+  "results": {
+    "0": {
+      "coupling": 0.0,
+      "ablation": {
+        "n_significant": 199,
+        "n_pairs": 200,
+        "fraction": 0.995
+      },
+      "recommended": {
+        "n_significant": 22,
+        "n_pairs": 200,
+        "fraction": 0.11
+      },
+      "conditioned": {
+        "n_significant": 17,
+        "n_pairs": 200,
+        "fraction": 0.085
+      },
+      "within_block": {
+        "n_significant": 12,
+        "n_pairs": 200,
+        "fraction": 0.06
+      },
+      "mcnemar_vs_recommended": {
+        "within_block_only": 6,
+        "other_only": 16,
+        "p": 0.052478790283203125
+      },
+      "mcnemar_vs_conditioned": {
+        "within_block_only": 7,
+        "other_only": 12,
+        "p": 0.359283447265625
+      }
+    },
+    "0.01": {
+      "coupling": 0.01,
+      "ablation": {
+        "n_significant": 199,
+        "n_pairs": 200,
+        "fraction": 0.995
+      },
+      "recommended": {
+        "n_significant": 28,
+        "n_pairs": 200,
+        "fraction": 0.14
+      },
+      "conditioned": {
+        "n_significant": 24,
+        "n_pairs": 200,
+        "fraction": 0.12
+      },
+      "within_block": {
+        "n_significant": 35,
+        "n_pairs": 200,
+        "fraction": 0.175
+      },
+      "mcnemar_vs_recommended": {
+        "within_block_only": 26,
+        "other_only": 19,
+        "p": 0.3712980344710104
+      },
+      "mcnemar_vs_conditioned": {
+        "within_block_only": 29,
+        "other_only": 18,
+        "p": 0.14386508844054896
+      }
+    },
+    "0.02": {
+      "coupling": 0.02,
+      "ablation": {
+        "n_significant": 200,
+        "n_pairs": 200,
+        "fraction": 1.0
+      },
+      "recommended": {
+        "n_significant": 55,
+        "n_pairs": 200,
+        "fraction": 0.275
+      },
+      "conditioned": {
+        "n_significant": 38,
+        "n_pairs": 200,
+        "fraction": 0.19
+      },
+      "within_block": {
+        "n_significant": 93,
+        "n_pairs": 200,
+        "fraction": 0.465
+      },
+      "mcnemar_vs_recommended": {
+        "within_block_only": 68,
+        "other_only": 30,
+        "p": 0.00015615831700632914
+      },
+      "mcnemar_vs_conditioned": {
+        "within_block_only": 68,
+        "other_only": 13,
+        "p": 3.8083949050165733e-10
+      }
+    },
+    "0.04": {
+      "coupling": 0.04,
+      "ablation": {
+        "n_significant": 200,
+        "n_pairs": 200,
+        "fraction": 1.0
+      },
+      "recommended": {
+        "n_significant": 96,
+        "n_pairs": 200,
+        "fraction": 0.48
+      },
+      "conditioned": {
+        "n_significant": 122,
+        "n_pairs": 200,
+        "fraction": 0.61
+      },
+      "within_block": {
+        "n_significant": 178,
+        "n_pairs": 200,
+        "fraction": 0.89
+      },
+      "mcnemar_vs_recommended": {
+        "within_block_only": 94,
+        "other_only": 12,
+        "p": 6.198097598927681e-17
+      },
+      "mcnemar_vs_conditioned": {
+        "within_block_only": 65,
+        "other_only": 9,
+        "p": 1.3509940352772294e-11
+      }
+    },
+    "0.08": {
+      "coupling": 0.08,
+      "ablation": {
+        "n_significant": 200,
+        "n_pairs": 200,
+        "fraction": 1.0
+      },
+      "recommended": {
+        "n_significant": 167,
+        "n_pairs": 200,
+        "fraction": 0.835
+      },
+      "conditioned": {
+        "n_significant": 197,
+        "n_pairs": 200,
+        "fraction": 0.985
+      },
+      "within_block": {
+        "n_significant": 200,
+        "n_pairs": 200,
+        "fraction": 1.0
+      },
+      "mcnemar_vs_recommended": {
+        "within_block_only": 33,
+        "other_only": 0,
+        "p": 2.3283064365386963e-10
+      },
+      "mcnemar_vs_conditioned": {
+        "within_block_only": 3,
+        "other_only": 0,
+        "p": 0.25
+      }
+    },
+    "0.16": {
+      "coupling": 0.16,
+      "ablation": {
+        "n_significant": 200,
+        "n_pairs": 200,
+        "fraction": 1.0
+      },
+      "recommended": {
+        "n_significant": 196,
+        "n_pairs": 200,
+        "fraction": 0.98
+      },
+      "conditioned": {
+        "n_significant": 200,
+        "n_pairs": 200,
+        "fraction": 1.0
+      },
+      "within_block": {
+        "n_significant": 200,
+        "n_pairs": 200,
+        "fraction": 1.0
+      },
+      "mcnemar_vs_recommended": {
+        "within_block_only": 4,
+        "other_only": 0,
+        "p": 0.125
+      },
+      "mcnemar_vs_conditioned": {
+        "within_block_only": 0,
+        "other_only": 0,
+        "p": 1.0
+      }
+    },
+    "0.32": {
+      "coupling": 0.32,
+      "ablation": {
+        "n_significant": 200,
+        "n_pairs": 200,
+        "fraction": 1.0
+      },
+      "recommended": {
+        "n_significant": 199,
+        "n_pairs": 200,
+        "fraction": 0.995
+      },
+      "conditioned": {
+        "n_significant": 200,
+        "n_pairs": 200,
+        "fraction": 1.0
+      },
+      "within_block": {
+        "n_significant": 200,
+        "n_pairs": 200,
+        "fraction": 1.0
+      },
+      "mcnemar_vs_recommended": {
+        "within_block_only": 1,
+        "other_only": 0,
+        "p": 1.0
+      },
+      "mcnemar_vs_conditioned": {
+        "within_block_only": 0,
+        "other_only": 0,
+        "p": 1.0
+      }
+    }
+  }
+}

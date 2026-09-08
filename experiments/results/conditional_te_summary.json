@@ -1,0 +1,146 @@
+{
+  "description": "Null-control false-positive rate of block-conditioned transfer entropy on the full, untrimmed series. One block is the unconditional statistic.",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "rounds": 12000,
+  "alpha": 0.05,
+  "surrogates_per_pair": 200,
+  "results": {
+    "1": {
+      "n_blocks": 1,
+      "rounds_per_block": 12000,
+      "n_significant": 200,
+      "n_pairs": 200,
+      "fraction": 1.0,
+      "seed_mean": 1.0,
+      "seed_sd": 0.0,
+      "per_seed_rates": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "2": {
+      "n_blocks": 2,
+      "rounds_per_block": 6000,
+      "n_significant": 200,
+      "n_pairs": 200,
+      "fraction": 1.0,
+      "seed_mean": 1.0,
+      "seed_sd": 0.0,
+      "per_seed_rates": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "4": {
+      "n_blocks": 4,
+      "rounds_per_block": 3000,
+      "n_significant": 130,
+      "n_pairs": 200,
+      "fraction": 0.6500000000000001,
+      "seed_mean": 0.6500000000000001,
+      "seed_sd": 0.1615893285805443,
+      "per_seed_rates": [
+        0.6,
+        0.9,
+        0.5,
+        0.7,
+        0.8,
+        0.35,
+        0.65,
+        0.55,
+        0.65,
+        0.8
+      ]
+    },
+    "8": {
+      "n_blocks": 8,
+      "rounds_per_block": 1500,
+      "n_significant": 24,
+      "n_pairs": 200,
+      "fraction": 0.12,
+      "seed_mean": 0.12,
+      "seed_sd": 0.0752772652709081,
+      "per_seed_rates": [
+        0.05,
+        0.2,
+        0.0,
+        0.1,
+        0.2,
+        0.05,
+        0.1,
+        0.2,
+        0.1,
+        0.2
+      ]
+    },
+    "16": {
+      "n_blocks": 16,
+      "rounds_per_block": 750,
+      "n_significant": 17,
+      "n_pairs": 200,
+      "fraction": 0.085,
+      "seed_mean": 0.085,
+      "seed_sd": 0.05797509043642029,
+      "per_seed_rates": [
+        0.1,
+        0.1,
+        0.0,
+        0.1,
+        0.05,
+        0.05,
+        0.2,
+        0.05,
+        0.05,
+        0.15
+      ]
+    },
+    "32": {
+      "n_blocks": 32,
+      "rounds_per_block": 375,
+      "n_significant": 12,
+      "n_pairs": 200,
+      "fraction": 0.06,
+      "seed_mean": 0.06,
+      "seed_sd": 0.05676462121975467,
+      "per_seed_rates": [
+        0.15,
+        0.1,
+        0.0,
+        0.0,
+        0.05,
+        0.05,
+        0.05,
+        0.0,
+        0.05,
+        0.15
+      ]
+    }
+  }
+}

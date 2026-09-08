@@ -1,0 +1,208 @@
+{
+  "provenance": {
+    "generated_utc": "2026-08-21T01:33:21+00:00",
+    "script": "run_epsilon_binning.py",
+    "script_sha256_16": "d576b0ced84c44d2",
+    "gamebrains_commit": "b01cdd7",
+    "libraries": {
+      "python": "3.11.9",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "statsmodels": "0.14.6",
+      "sklearn": "1.9.0",
+      "torch": "2.12.1+cpu"
+    },
+    "raw_data": "epsilon_binning_pairs.jsonl"
+  },
+  "description": "Null-control false-positive rate of block-conditioned transfer entropy with blocks placed by equal time versus equal epsilon, on the full untrimmed series.",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "rounds": 12000,
+  "alpha": 0.05,
+  "schedule": {
+    "eps_start": 1.0,
+    "eps_min": 0.02,
+    "eps_decay": 0.9995
+  },
+  "results": {
+    "time_4": {
+      "scheme": "time",
+      "n_blocks_requested": 4,
+      "n_blocks_realized": 4,
+      "block_sizes": [
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "n_significant": 130,
+      "n_pairs": 200,
+      "fraction": 0.65
+    },
+    "epsilon_4": {
+      "scheme": "epsilon",
+      "n_blocks_requested": 4,
+      "n_blocks_realized": 4,
+      "block_sizes": [
+        9344,
+        1309,
+        785,
+        562
+      ],
+      "n_significant": 86,
+      "n_pairs": 200,
+      "fraction": 0.43
+    },
+    "epsquantile_4": {
+      "scheme": "epsquantile",
+      "n_blocks_requested": 4,
+      "n_blocks_realized": 4,
+      "block_sizes": [
+        4177,
+        1823,
+        3000,
+        3000
+      ],
+      "n_significant": 133,
+      "n_pairs": 200,
+      "fraction": 0.665
+    },
+    "time_8": {
+      "scheme": "time",
+      "n_blocks_requested": 8,
+      "n_blocks_realized": 8,
+      "block_sizes": [
+        1500,
+        1500,
+        1500,
+        1500,
+        1500,
+        1500,
+        1500,
+        1500
+      ],
+      "n_significant": 24,
+      "n_pairs": 200,
+      "fraction": 0.12
+    },
+    "epsilon_8": {
+      "scheme": "epsilon",
+      "n_blocks_requested": 8,
+      "n_blocks_realized": 8,
+      "block_sizes": [
+        8104,
+        1240,
+        760,
+        549,
+        431,
+        354,
+        300,
+        262
+      ],
+      "n_significant": 18,
+      "n_pairs": 200,
+      "fraction": 0.09
+    },
+    "epsquantile_8": {
+      "scheme": "epsquantile",
+      "n_blocks_requested": 8,
+      "n_blocks_realized": 7,
+      "block_sizes": [
+        4177,
+        323,
+        1500,
+        1500,
+        1500,
+        1500,
+        1500
+      ],
+      "n_significant": 18,
+      "n_pairs": 200,
+      "fraction": 0.09
+    },
+    "time_16": {
+      "scheme": "time",
+      "n_blocks_requested": 16,
+      "n_blocks_realized": 16,
+      "block_sizes": [
+        750,
+        750,
+        750,
+        750,
+        750,
+        750,
+        750,
+        750,
+        750,
+        750,
+        750,
+        750,
+        750,
+        750,
+        750,
+        750
+      ],
+      "n_significant": 17,
+      "n_pairs": 200,
+      "fraction": 0.085
+    },
+    "epsilon_16": {
+      "scheme": "epsilon",
+      "n_blocks_requested": 16,
+      "n_blocks_realized": 16,
+      "block_sizes": [
+        6980,
+        1124,
+        715,
+        525,
+        416,
+        344,
+        293,
+        256,
+        227,
+        204,
+        184,
+        170,
+        156,
+        144,
+        135,
+        127
+      ],
+      "n_significant": 16,
+      "n_pairs": 200,
+      "fraction": 0.08
+    },
+    "epsquantile_16": {
+      "scheme": "epsquantile",
+      "n_blocks_requested": 16,
+      "n_blocks_realized": 12,
+      "block_sizes": [
+        4177,
+        323,
+        750,
+        750,
+        750,
+        750,
+        750,
+        750,
+        750,
+        750,
+        750,
+        750
+      ],
+      "n_significant": 19,
+      "n_pairs": 200,
+      "fraction": 0.095
+    }
+  }
+}

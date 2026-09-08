@@ -1,0 +1,135 @@
+{
+  "description": "Does the failure need a monotone trend, or any time-varying marginal? And does the within-block surrogate survive a marginal that moves inside a block? Bernoulli series, no agents and no game.",
+  "provenance": {
+    "generated_utc": "2026-09-05T19:45:41+00:00",
+    "script": "run_nonmonotone_drift.py",
+    "script_sha256_16": "8e107c2d4507125b",
+    "gamebrains_commit": "b01cdd7",
+    "libraries": {
+      "python": "3.11.9",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "statsmodels": "0.14.6",
+      "sklearn": "1.9.0",
+      "torch": "2.12.1+cpu"
+    }
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "rounds": 12000,
+  "n_blocks": 32,
+  "block_length_rounds": 375,
+  "pairs_per_seed": 20,
+  "surrogates_per_pair": 200,
+  "realized_test_size": 0.04975124378109453,
+  "results": {
+    "monotone": {
+      "ablation": {
+        "n_significant": 400,
+        "n_pairs": 400,
+        "fraction": 1.0,
+        "wilson_95": [
+          0.9904877056657034,
+          0.9999999999999999
+        ],
+        "binom_p_vs_realized_size": 0.0
+      },
+      "within_block": {
+        "n_significant": 26,
+        "n_pairs": 400,
+        "fraction": 0.065,
+        "wilson_95": [
+          0.04474048189620037,
+          0.09353521417463762
+        ],
+        "binom_p_vs_realized_size": 0.16618243032434754
+      }
+    },
+    "smooth_random": {
+      "ablation": {
+        "n_significant": 293,
+        "n_pairs": 400,
+        "fraction": 0.7325,
+        "wilson_95": [
+          0.6870591672528669,
+          0.7735176158816853
+        ],
+        "binom_p_vs_realized_size": 2.1961556471516757e-285
+      },
+      "within_block": {
+        "n_significant": 22,
+        "n_pairs": 400,
+        "fraction": 0.055,
+        "wilson_95": [
+          0.03659849414955067,
+          0.08186744780797323
+        ],
+        "binom_p_vs_realized_size": 0.5665030151236301
+      }
+    },
+    "fast_wander": {
+      "ablation": {
+        "n_significant": 220,
+        "n_pairs": 400,
+        "fraction": 0.55,
+        "wilson_95": [
+          0.5010009985806122,
+          0.5980477719859582
+        ],
+        "binom_p_vs_realized_size": 2.9598776236481615e-173
+      },
+      "within_block": {
+        "n_significant": 127,
+        "n_pairs": 400,
+        "fraction": 0.3175,
+        "wilson_95": [
+          0.27380177308238884,
+          0.36467021434962943
+        ],
+        "binom_p_vs_realized_size": 4.956592439117006e-65
+      }
+    },
+    "constant": {
+      "ablation": {
+        "n_significant": 15,
+        "n_pairs": 400,
+        "fraction": 0.0375,
+        "wilson_95": [
+          0.022855029814710864,
+          0.060943842444513396
+        ],
+        "binom_p_vs_realized_size": 0.30067065825978834
+      },
+      "within_block": {
+        "n_significant": 17,
+        "n_pairs": 400,
+        "fraction": 0.0425,
+        "wilson_95": [
+          0.026701694991131113,
+          0.0670020543247502
+        ],
+        "binom_p_vs_realized_size": 0.6444096909644679
+      }
+    }
+  }
+}

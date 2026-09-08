@@ -1,0 +1,38 @@
+{
+  "description": "KPSS-driven adaptive blocking and inverse-variance weighted transfer entropy on the null control, full untrimmed series.",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "alpha": 0.05,
+  "kpss_alpha": 0.05,
+  "min_block": 300,
+  "surrogates_per_pair": 200,
+  "bootstrap": 60,
+  "blocks_chosen": {
+    "median": 13.0,
+    "min": 9,
+    "max": 18,
+    "mean": 13.125
+  },
+  "results": {
+    "adaptive_conditional": {
+      "n_significant": 13,
+      "n_pairs": 200,
+      "fraction": 0.065
+    },
+    "adaptive_weighted": {
+      "n_significant": 18,
+      "n_pairs": 200,
+      "fraction": 0.09
+    }
+  }
+}

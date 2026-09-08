@@ -1,0 +1,68 @@
+{
+  "alpha": 0.05,
+  "note": "Wilson 95% CIs; paired comparison via exact McNemar; all counts read from the generated summary JSONs",
+  "public_goods": {
+    "source": "all_experiments_summary.json",
+    "ablation": {
+      "k": 3000,
+      "n": 3000,
+      "rate": 1.0,
+      "wilson95": [
+        0.9987211512746742,
+        1.0
+      ]
+    },
+    "recommended": {
+      "k": 126,
+      "n": 3000,
+      "rate": 0.042,
+      "wilson95": [
+        0.03538857323595209,
+        0.04978285219644649
+      ]
+    },
+    "mcnemar_discordant": {
+      "b_ablation_only": 2874,
+      "c_recommended_only": 0
+    },
+    "mcnemar_p": 0.0,
+    "binomial_vs_nominal_p": 0.04427934591391852
+  },
+  "congestion": {
+    "source": "second_game_summary.json",
+    "ablation": {
+      "k": 1998,
+      "n": 2000,
+      "rate": 0.999,
+      "wilson95": [
+        0.9963610657309615,
+        0.9997257210823479
+      ]
+    },
+    "recommended": {
+      "k": 220,
+      "n": 2000,
+      "rate": 0.11,
+      "wilson95": [
+        0.09702766640529693,
+        0.12446763047408034
+      ]
+    },
+    "mcnemar_discordant": {
+      "b_ablation_only": 1778,
+      "c_recommended_only": 0
+    },
+    "mcnemar_p": 0.0,
+    "binomial_vs_nominal_p": 6.948310641660179e-27
+  },
+  "congestion_replication": {
+    "k": 239,
+    "n": 2000,
+    "rate": 0.1195,
+    "wilson95": [
+      0.1060082089322041,
+      0.13445066404882938
+    ],
+    "binomial_vs_nominal_p": 2.913710670645319e-34
+  }
+}

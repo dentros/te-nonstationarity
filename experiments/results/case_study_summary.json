@@ -1,0 +1,189 @@
+{
+  "qlearning_entropy_first_window_bits": 0.9989851764224481,
+  "qlearning_entropy_last_window_bits": 0.9133428601333886,
+  "qlearning_entropy_converged_ci95": [
+    0.8303531100948403,
+    0.9684850607870235
+  ],
+  "qlearning_mi_by_agent": {
+    "Q0": 0.06783394642040719,
+    "Q1": 0.15949812591402646,
+    "AllC": 0.0,
+    "AllD": 0.0,
+    "TFT": 0.8046974312180952
+  },
+  "qlearning_mi_n_samples": 5000,
+  "markovbrain_fitness_best": 2.5,
+  "markovbrain_fitness_avg": 0.9833333333333334,
+  "markovbrain_mi_by_agent": {
+    "MB0": 0.00011426343705370212,
+    "MB1": -3.4319101788554685e-05,
+    "MB2": 0.00011946932970133273,
+    "MB3": -4.2918420448789796e-05
+  },
+  "family_b_illustration": {
+    "phi": 0.000896,
+    "complex_nodes": [
+      3,
+      4,
+      5
+    ],
+    "causal_autonomy_bits": 1.0620469364695035,
+    "max_possible_bits": 3,
+    "n_nodes": 6,
+    "n_sensor": 3,
+    "n_hidden": 2,
+    "n_motor": 1
+  },
+  "te_real_n_pairs": 20,
+  "te_real_n_significant": 6,
+  "te_real_fraction_significant": 0.3,
+  "te_real_mean_bits_all_pairs": 0.07344550631457807,
+  "te_real_mean_bits_significant_only": 0.24481835438192676,
+  "te_control_n_pairs": 30,
+  "te_control_n_significant": 2,
+  "te_control_fraction_significant": 0.06666666666666667,
+  "te_control_mean_bits": 9.366132317853807e-05,
+  "te_real_by_pair": {
+    "0->1": {
+      "bits": 0.12283590571566227,
+      "p_value": 0.004975124378109453,
+      "n_surrogates": 200,
+      "surrogate_mean_bits": 1.0324804412822353e-05,
+      "surrogate_std_bits": 0.00029717282445768973
+    },
+    "0->2": {
+      "bits": 0.0,
+      "p_value": 1.0,
+      "n_surrogates": 200,
+      "surrogate_mean_bits": 0.0,
+      "surrogate_std_bits": 0.0
+    },
+    "0->3": {
+      "bits": 0.0,
+      "p_value": 1.0,
+      "n_surrogates": 200,
+      "surrogate_mean_bits": 0.0,
+      "surrogate_std_bits": 0.0
+    },
+    "0->4": {
+      "bits": 0.5691915268157235,
+      "p_value": 0.004975124378109453,
+      "n_surrogates": 200,
+      "surrogate_mean_bits": -9.539202257005108e-06,
+      "surrogate_std_bits": 0.0002720551477560353
+    },
+    "1->0": {
+      "bits": 0.105860834798301,
+      "p_value": 0.004975124378109453,
+      "n_surrogates": 200,
+      "surrogate_mean_bits": 1.782270180315404e-05,
+      "surrogate_std_bits": 0.0003093266271099616
+    },
+    "1->2": {
+      "bits": 0.0,
+      "p_value": 1.0,
+      "n_surrogates": 200,
+      "surrogate_mean_bits": 0.0,
+      "surrogate_std_bits": 0.0
+    },
+    "1->3": {
+      "bits": 0.0,
+      "p_value": 1.0,
+      "n_surrogates": 200,
+      "surrogate_mean_bits": 0.0,
+      "surrogate_std_bits": 0.0
+    },
+    "1->4": {
+      "bits": 0.41622165399953914,
+      "p_value": 0.004975124378109453,
+      "n_surrogates": 200,
+      "surrogate_mean_bits": -3.920198748655679e-05,
+      "surrogate_std_bits": 0.00023169697242720493
+    },
+    "2->0": {
+      "bits": 0.0,
+      "p_value": 1.0,
+      "n_surrogates": 200,
+      "surrogate_mean_bits": 0.0,
+      "surrogate_std_bits": 0.0
+    },
+    "2->1": {
+      "bits": 2.220446049250313e-16,
+      "p_value": 1.0,
+      "n_surrogates": 200,
+      "surrogate_mean_bits": 2.220446049250313e-16,
+      "surrogate_std_bits": 0.0
+    },
+    "2->3": {
+      "bits": 0.0,
+      "p_value": 1.0,
+      "n_surrogates": 200,
+      "surrogate_mean_bits": 0.0,
+      "surrogate_std_bits": 0.0
+    },
+    "2->4": {
+      "bits": 2.220446049250313e-16,
+      "p_value": 1.0,
+      "n_surrogates": 200,
+      "surrogate_mean_bits": 2.220446049250313e-16,
+      "surrogate_std_bits": 0.0
+    },
+    "3->0": {
+      "bits": 0.0,
+      "p_value": 1.0,
+      "n_surrogates": 200,
+      "surrogate_mean_bits": 0.0,
+      "surrogate_std_bits": 0.0
+    },
+    "3->1": {
+      "bits": 2.220446049250313e-16,
+      "p_value": 1.0,
+      "n_surrogates": 200,
+      "surrogate_mean_bits": 2.220446049250313e-16,
+      "surrogate_std_bits": 0.0
+    },
+    "3->2": {
+      "bits": 0.0,
+      "p_value": 1.0,
+      "n_surrogates": 200,
+      "surrogate_mean_bits": 0.0,
+      "surrogate_std_bits": 0.0
+    },
+    "3->4": {
+      "bits": 2.220446049250313e-16,
+      "p_value": 1.0,
+      "n_surrogates": 200,
+      "surrogate_mean_bits": 2.220446049250313e-16,
+      "surrogate_std_bits": 0.0
+    },
+    "4->0": {
+      "bits": 0.17521087320195727,
+      "p_value": 0.004975124378109453,
+      "n_surrogates": 200,
+      "surrogate_mean_bits": -2.8067620788951864e-05,
+      "surrogate_std_bits": 0.00025776487909945123
+    },
+    "4->1": {
+      "bits": 0.0795893317603773,
+      "p_value": 0.004975124378109453,
+      "n_surrogates": 200,
+      "surrogate_mean_bits": -3.265533964705636e-05,
+      "surrogate_std_bits": 0.00023994135311180856
+    },
+    "4->2": {
+      "bits": 0.0,
+      "p_value": 1.0,
+      "n_surrogates": 200,
+      "surrogate_mean_bits": 0.0,
+      "surrogate_std_bits": 0.0
+    },
+    "4->3": {
+      "bits": 0.0,
+      "p_value": 1.0,
+      "n_surrogates": 200,
+      "surrogate_mean_bits": 0.0,
+      "surrogate_std_bits": 0.0
+    }
+  }
+}

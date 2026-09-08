@@ -1,0 +1,477 @@
+{
+  "description": "Ensemble transfer entropy estimated across independent runs at matched rounds, never pooling over time, against the pooled statistic on the same data. Null control, full untrimmed series.",
+  "provenance": {
+    "generated_utc": "2026-09-01T20:07:01+00:00",
+    "script": "-c",
+    "script_sha256_16": "unavailable",
+    "gamebrains_commit": "b01cdd7",
+    "libraries": {
+      "python": "3.11.9",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "statsmodels": "0.14.6",
+      "sklearn": "1.9.0",
+      "torch": "2.12.1+cpu"
+    }
+  },
+  "rounds": 12000,
+  "stride": 2,
+  "surrogates_per_pair": 200,
+  "alpha": 0.05,
+  "null_model": "trial shuffling: permute the run supplying the source, once per surrogate",
+  "note": "The pooled comparison uses 10 realizations per pair; it needs no precision since the rate is at or near 100%.",
+  "results": {
+    "public_goods": {
+      "n_pairs": 30,
+      "ensemble": {
+        "n_significant": 1,
+        "n_tests": 30,
+        "fraction": 0.03333333333333333
+      },
+      "pooled": {
+        "n_significant": 300,
+        "n_tests": 300,
+        "fraction": 1.0
+      },
+      "per_pair": [
+        {
+          "source": 1,
+          "target": 0,
+          "ensemble_p": 0.13432835820895522,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 2,
+          "target": 0,
+          "ensemble_p": 0.17412935323383086,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 3,
+          "target": 0,
+          "ensemble_p": 0.36318407960199006,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 4,
+          "target": 0,
+          "ensemble_p": 0.9850746268656716,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 5,
+          "target": 0,
+          "ensemble_p": 0.13930348258706468,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 0,
+          "target": 1,
+          "ensemble_p": 0.6865671641791045,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 2,
+          "target": 1,
+          "ensemble_p": 0.04975124378109453,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 3,
+          "target": 1,
+          "ensemble_p": 0.736318407960199,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 4,
+          "target": 1,
+          "ensemble_p": 0.6417910447761194,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 5,
+          "target": 1,
+          "ensemble_p": 0.6517412935323383,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 0,
+          "target": 2,
+          "ensemble_p": 0.3283582089552239,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 1,
+          "target": 2,
+          "ensemble_p": 0.3283582089552239,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 3,
+          "target": 2,
+          "ensemble_p": 0.35323383084577115,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 4,
+          "target": 2,
+          "ensemble_p": 0.8557213930348259,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 5,
+          "target": 2,
+          "ensemble_p": 0.6069651741293532,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 0,
+          "target": 3,
+          "ensemble_p": 0.15422885572139303,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 1,
+          "target": 3,
+          "ensemble_p": 0.6169154228855721,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 2,
+          "target": 3,
+          "ensemble_p": 0.1044776119402985,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 4,
+          "target": 3,
+          "ensemble_p": 0.8009950248756219,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 5,
+          "target": 3,
+          "ensemble_p": 0.14925373134328357,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 0,
+          "target": 4,
+          "ensemble_p": 0.9850746268656716,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 1,
+          "target": 4,
+          "ensemble_p": 0.9253731343283582,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 2,
+          "target": 4,
+          "ensemble_p": 0.46766169154228854,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 3,
+          "target": 4,
+          "ensemble_p": 0.845771144278607,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 5,
+          "target": 4,
+          "ensemble_p": 0.15920398009950248,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 0,
+          "target": 5,
+          "ensemble_p": 0.8159203980099502,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 1,
+          "target": 5,
+          "ensemble_p": 0.42786069651741293,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 2,
+          "target": 5,
+          "ensemble_p": 0.527363184079602,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 3,
+          "target": 5,
+          "ensemble_p": 0.5472636815920398,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 4,
+          "target": 5,
+          "ensemble_p": 0.17412935323383086,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        }
+      ],
+      "ensemble_size": 50
+    },
+    "congestion": {
+      "n_pairs": 30,
+      "ensemble_size": 30,
+      "ensemble": {
+        "n_significant": 2,
+        "n_tests": 30,
+        "fraction": 0.06666666666666667
+      },
+      "pooled": {
+        "n_significant": 298,
+        "n_tests": 300,
+        "fraction": 0.9933333333333333
+      },
+      "per_pair": [
+        {
+          "source": 1,
+          "target": 0,
+          "ensemble_p": 0.7014925373134329,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 2,
+          "target": 0,
+          "ensemble_p": 0.42786069651741293,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 3,
+          "target": 0,
+          "ensemble_p": 0.36318407960199006,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 4,
+          "target": 0,
+          "ensemble_p": 0.13930348258706468,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 5,
+          "target": 0,
+          "ensemble_p": 0.29850746268656714,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 0,
+          "target": 1,
+          "ensemble_p": 0.3283582089552239,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 2,
+          "target": 1,
+          "ensemble_p": 0.08955223880597014,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 3,
+          "target": 1,
+          "ensemble_p": 0.6069651741293532,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 4,
+          "target": 1,
+          "ensemble_p": 0.6915422885572139,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 5,
+          "target": 1,
+          "ensemble_p": 1.0,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 0,
+          "target": 2,
+          "ensemble_p": 0.16417910447761194,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 1,
+          "target": 2,
+          "ensemble_p": 0.38308457711442784,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 3,
+          "target": 2,
+          "ensemble_p": 0.4577114427860697,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 4,
+          "target": 2,
+          "ensemble_p": 0.30845771144278605,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 5,
+          "target": 2,
+          "ensemble_p": 0.8159203980099502,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 0,
+          "target": 3,
+          "ensemble_p": 0.2835820895522388,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 1,
+          "target": 3,
+          "ensemble_p": 0.43283582089552236,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 2,
+          "target": 3,
+          "ensemble_p": 0.5970149253731343,
+          "pooled_flagged": 9,
+          "pooled_n": 10
+        },
+        {
+          "source": 4,
+          "target": 3,
+          "ensemble_p": 0.2537313432835821,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 5,
+          "target": 3,
+          "ensemble_p": 0.04477611940298507,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 0,
+          "target": 4,
+          "ensemble_p": 0.06467661691542288,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 1,
+          "target": 4,
+          "ensemble_p": 0.8905472636815921,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 2,
+          "target": 4,
+          "ensemble_p": 0.7860696517412935,
+          "pooled_flagged": 9,
+          "pooled_n": 10
+        },
+        {
+          "source": 3,
+          "target": 4,
+          "ensemble_p": 0.8159203980099502,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 5,
+          "target": 4,
+          "ensemble_p": 0.8059701492537313,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 0,
+          "target": 5,
+          "ensemble_p": 0.5671641791044776,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 1,
+          "target": 5,
+          "ensemble_p": 0.263681592039801,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 2,
+          "target": 5,
+          "ensemble_p": 0.5472636815920398,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 3,
+          "target": 5,
+          "ensemble_p": 0.014925373134328358,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        },
+        {
+          "source": 4,
+          "target": 5,
+          "ensemble_p": 0.4129353233830846,
+          "pooled_flagged": 10,
+          "pooled_n": 10
+        }
+      ]
+    }
+  }
+}

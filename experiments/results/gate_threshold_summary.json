@@ -1,0 +1,253 @@
+{
+  "description": "Every setting of the stationarity gate, 'at least k of 6 series stationary'. Re-analysis of stored per-seed quantities; nothing is simulated. Six series per seed means six settings, so this is a complete enumeration rather than a threshold search.",
+  "provenance": {
+    "generated_utc": "2026-09-02T15:03:16+00:00",
+    "script": "run_gate_threshold.py",
+    "script_sha256_16": "a4fd94e749f098a5",
+    "gamebrains_commit": "b01cdd7",
+    "libraries": {
+      "python": "3.11.9",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "statsmodels": "0.14.6",
+      "sklearn": "1.9.0",
+      "torch": "2.12.1+cpu"
+    }
+  },
+  "source": "stationarity_vs_fpr.json",
+  "n_series_per_seed": 6,
+  "pairs_per_seed": 20,
+  "realized_test_size": 0.04975124378109453,
+  "results": {
+    "public_goods": {
+      "n_seeds": 100,
+      "settings": [
+        {
+          "min_stationary_series": 6,
+          "n_seeds_passing": 75,
+          "pass": {
+            "n_significant": 43,
+            "n_pairs": 1500,
+            "fraction": 0.028666666666666667,
+            "wilson_95": [
+              0.021351416342839408,
+              0.03838989368271835
+            ],
+            "binom_p_vs_realized_size": 6.589882649160508e-05,
+            "verdict": "below nominal"
+          },
+          "fail": {
+            "n_significant": 18,
+            "n_pairs": 500,
+            "fraction": 0.036
+          }
+        },
+        {
+          "min_stationary_series": 5,
+          "n_seeds_passing": 99,
+          "pass": {
+            "n_significant": 60,
+            "n_pairs": 1980,
+            "fraction": 0.030303030303030304,
+            "wilson_95": [
+              0.023614705198720904,
+              0.03881037331249864
+            ],
+            "binom_p_vs_realized_size": 2.677260806299007e-05,
+            "verdict": "below nominal"
+          },
+          "fail": {
+            "n_significant": 1,
+            "n_pairs": 20,
+            "fraction": 0.05
+          }
+        },
+        {
+          "min_stationary_series": 4,
+          "n_seeds_passing": 100,
+          "pass": {
+            "n_significant": 61,
+            "n_pairs": 2000,
+            "fraction": 0.0305,
+            "wilson_95": [
+              0.02381739549016912,
+              0.03898271190692737
+            ],
+            "binom_p_vs_realized_size": 2.9465329082957777e-05,
+            "verdict": "below nominal"
+          },
+          "fail": null
+        },
+        {
+          "min_stationary_series": 3,
+          "n_seeds_passing": 100,
+          "pass": {
+            "n_significant": 61,
+            "n_pairs": 2000,
+            "fraction": 0.0305,
+            "wilson_95": [
+              0.02381739549016912,
+              0.03898271190692737
+            ],
+            "binom_p_vs_realized_size": 2.9465329082957777e-05,
+            "verdict": "below nominal"
+          },
+          "fail": null
+        },
+        {
+          "min_stationary_series": 2,
+          "n_seeds_passing": 100,
+          "pass": {
+            "n_significant": 61,
+            "n_pairs": 2000,
+            "fraction": 0.0305,
+            "wilson_95": [
+              0.02381739549016912,
+              0.03898271190692737
+            ],
+            "binom_p_vs_realized_size": 2.9465329082957777e-05,
+            "verdict": "below nominal"
+          },
+          "fail": null
+        },
+        {
+          "min_stationary_series": 1,
+          "n_seeds_passing": 100,
+          "pass": {
+            "n_significant": 61,
+            "n_pairs": 2000,
+            "fraction": 0.0305,
+            "wilson_95": [
+              0.02381739549016912,
+              0.03898271190692737
+            ],
+            "binom_p_vs_realized_size": 2.9465329082957777e-05,
+            "verdict": "below nominal"
+          },
+          "fail": null
+        }
+      ]
+    },
+    "congestion": {
+      "n_seeds": 100,
+      "settings": [
+        {
+          "min_stationary_series": 6,
+          "n_seeds_passing": 3,
+          "pass": {
+            "n_significant": 2,
+            "n_pairs": 60,
+            "fraction": 0.03333333333333333,
+            "wilson_95": [
+              0.00918931925619787,
+              0.11363774274308602
+            ],
+            "binom_p_vs_realized_size": 0.77016376799991,
+            "verdict": "at nominal"
+          },
+          "fail": {
+            "n_significant": 234,
+            "n_pairs": 1940,
+            "fraction": 0.12061855670103093
+          }
+        },
+        {
+          "min_stationary_series": 5,
+          "n_seeds_passing": 22,
+          "pass": {
+            "n_significant": 28,
+            "n_pairs": 440,
+            "fraction": 0.06363636363636363,
+            "wilson_95": [
+              0.04439161652937165,
+              0.09043458690753903
+            ],
+            "binom_p_vs_realized_size": 0.1868194678076042,
+            "verdict": "at nominal"
+          },
+          "fail": {
+            "n_significant": 208,
+            "n_pairs": 1560,
+            "fraction": 0.13333333333333333
+          }
+        },
+        {
+          "min_stationary_series": 4,
+          "n_seeds_passing": 50,
+          "pass": {
+            "n_significant": 95,
+            "n_pairs": 1000,
+            "fraction": 0.095,
+            "wilson_95": [
+              0.07834523457904741,
+              0.11475443979425223
+            ],
+            "binom_p_vs_realized_size": 3.724657999054806e-09,
+            "verdict": "above nominal"
+          },
+          "fail": {
+            "n_significant": 141,
+            "n_pairs": 1000,
+            "fraction": 0.141
+          }
+        },
+        {
+          "min_stationary_series": 3,
+          "n_seeds_passing": 74,
+          "pass": {
+            "n_significant": 151,
+            "n_pairs": 1480,
+            "fraction": 0.10202702702702703,
+            "wilson_95": [
+              0.08762208832778652,
+              0.11849255889589085
+            ],
+            "binom_p_vs_realized_size": 3.764374295043468e-16,
+            "verdict": "above nominal"
+          },
+          "fail": {
+            "n_significant": 85,
+            "n_pairs": 520,
+            "fraction": 0.16346153846153846
+          }
+        },
+        {
+          "min_stationary_series": 2,
+          "n_seeds_passing": 92,
+          "pass": {
+            "n_significant": 207,
+            "n_pairs": 1840,
+            "fraction": 0.1125,
+            "wilson_95": [
+              0.09886203427964735,
+              0.1277526005208642
+            ],
+            "binom_p_vs_realized_size": 9.284742720628047e-27,
+            "verdict": "above nominal"
+          },
+          "fail": {
+            "n_significant": 29,
+            "n_pairs": 160,
+            "fraction": 0.18125
+          }
+        },
+        {
+          "min_stationary_series": 1,
+          "n_seeds_passing": 100,
+          "pass": {
+            "n_significant": 236,
+            "n_pairs": 2000,
+            "fraction": 0.118,
+            "wilson_95": [
+              0.10458823578198477,
+              0.13287638834089247
+            ],
+            "binom_p_vs_realized_size": 1.8558776329575915e-33,
+            "verdict": "above nominal"
+          },
+          "fail": null
+        }
+      ]
+    }
+  }
+}

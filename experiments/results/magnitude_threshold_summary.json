@@ -1,0 +1,82 @@
+{
+  "description": "Magnitude of transfer entropy on null-control pairs, against the magnitude of structurally connected pairs, to test whether a simple cutoff would substitute for the stationarity precondition.",
+  "provenance": {
+    "generated_utc": "2026-08-28T14:55:05+00:00",
+    "script": "run_magnitude_threshold.py",
+    "script_sha256_16": "962ae8ba5cd7228a",
+    "gamebrains_commit": "b01cdd7",
+    "libraries": {
+      "python": "3.11.9",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "statsmodels": "0.14.6",
+      "sklearn": "1.9.0",
+      "torch": "2.12.1+cpu"
+    }
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "rounds": 12000,
+  "burn_in": 8000,
+  "pairs_per_seed": 20,
+  "alpha": 0.05,
+  "null_control_full_series": {
+    "q00": 0.006882486690942102,
+    "q05": 0.008957010793358379,
+    "q25": 0.010690513449896369,
+    "q50": 0.011871352948793601,
+    "q75": 0.013022887427590543,
+    "q95": 0.014579359679727908,
+    "q100": 0.017923245478856598,
+    "mean": 0.011846074956555968,
+    "n": 400
+  },
+  "null_control_post_transient": {
+    "q00": -0.0001432622414494905,
+    "q05": -0.00010850993502094508,
+    "q25": -1.5672712237790876e-05,
+    "q50": 0.00013697589053309617,
+    "q75": 0.00017033008159371768,
+    "q95": 0.00039181131665914774,
+    "q100": 0.0014775288866802766,
+    "mean": 0.00011678669929539744,
+    "n": 400
+  },
+  "genuine_links_post_transient": {
+    "q00": -6.772401092705604e-05,
+    "q05": 0.007533092857183368,
+    "q25": 0.0353214864208764,
+    "q50": 0.31220159724791996,
+    "q75": 0.553352052002922,
+    "q95": 0.6530759207566706,
+    "q100": 0.9273081063601731,
+    "mean": 0.31782337317341713,
+    "n": 600
+  },
+  "cutoff_removing_all_false_positives": 0.017923245478856598,
+  "fraction_of_genuine_links_surviving_that_cutoff": 0.7833333333333333,
+  "overlap": {
+    "genuine_below_max_false_positive": 130,
+    "genuine_total": 600
+  }
+}

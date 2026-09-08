@@ -1,0 +1,165 @@
+{
+  "description": "Block-conditioned transfer entropy on the congestion null control, the game where transient exclusion alone stalls at 11.0%. Identical protocol to run_conditional_te.py, which measured only the social dilemma.",
+  "provenance": {
+    "generated_utc": "2026-08-30T00:41:54+00:00",
+    "script": "run_conditional_congestion.py",
+    "script_sha256_16": "3c2b5c75be976fb0",
+    "gamebrains_commit": "b01cdd7",
+    "libraries": {
+      "python": "3.11.9",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "statsmodels": "0.14.6",
+      "sklearn": "1.9.0",
+      "torch": "2.12.1+cpu"
+    }
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "rounds": 12000,
+  "burn_in": 8000,
+  "pairs_per_seed": 20,
+  "surrogates_per_pair": 200,
+  "alpha": 0.05,
+  "block_counts": [
+    1,
+    8,
+    32
+  ],
+  "results": {
+    "full_series": {
+      "1": {
+        "n_blocks": 1,
+        "n_significant": 199,
+        "n_pairs": 200,
+        "fraction": 0.995,
+        "seed_mean": 0.9949999999999999,
+        "seed_sd": 0.01581138830084191,
+        "per_seed_rates": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.95,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "8": {
+        "n_blocks": 8,
+        "n_significant": 34,
+        "n_pairs": 200,
+        "fraction": 0.17,
+        "seed_mean": 0.16999999999999998,
+        "seed_sd": 0.12292725943057184,
+        "per_seed_rates": [
+          0.05,
+          0.05,
+          0.1,
+          0.4,
+          0.35,
+          0.25,
+          0.1,
+          0.15,
+          0.1,
+          0.15
+        ]
+      },
+      "32": {
+        "n_blocks": 32,
+        "n_significant": 17,
+        "n_pairs": 200,
+        "fraction": 0.085,
+        "seed_mean": 0.08499999999999999,
+        "seed_sd": 0.05797509043642029,
+        "per_seed_rates": [
+          0.1,
+          0.05,
+          0.05,
+          0.1,
+          0.15,
+          0.2,
+          0.05,
+          0.05,
+          0.0,
+          0.1
+        ]
+      }
+    },
+    "post_transient": {
+      "1": {
+        "n_blocks": 1,
+        "n_significant": 23,
+        "n_pairs": 200,
+        "fraction": 0.115,
+        "seed_mean": 0.11499999999999999,
+        "seed_sd": 0.08514693182963201,
+        "per_seed_rates": [
+          0.0,
+          0.05,
+          0.05,
+          0.15,
+          0.2,
+          0.25,
+          0.2,
+          0.05,
+          0.05,
+          0.15
+        ]
+      },
+      "8": {
+        "n_blocks": 8,
+        "n_significant": 19,
+        "n_pairs": 200,
+        "fraction": 0.095,
+        "seed_mean": 0.095,
+        "seed_sd": 0.06433419688539595,
+        "per_seed_rates": [
+          0.1,
+          0.0,
+          0.05,
+          0.15,
+          0.0,
+          0.15,
+          0.1,
+          0.1,
+          0.2,
+          0.1
+        ]
+      },
+      "32": {
+        "n_blocks": 32,
+        "n_significant": 19,
+        "n_pairs": 200,
+        "fraction": 0.095,
+        "seed_mean": 0.095,
+        "seed_sd": 0.05986094998689324,
+        "per_seed_rates": [
+          0.05,
+          0.0,
+          0.15,
+          0.15,
+          0.05,
+          0.15,
+          0.05,
+          0.05,
+          0.15,
+          0.15
+        ]
+      }
+    }
+  }
+}

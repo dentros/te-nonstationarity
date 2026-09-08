@@ -1,0 +1,73 @@
+{
+  "description": "Statistics quoted in the manuscript that no experiment script stores. Recomputed from stored counts; nothing here re-runs an experiment.",
+  "alpha": 0.05,
+  "realized_test_size": 0.04975124378109453,
+  "statistics": {
+    "mcnemar_within_block_vs_exclusion_pgg_c0.04": {
+      "quoted_in": "Section IV-J and Section I",
+      "within_block_only": 83,
+      "other_only": 15,
+      "p_value": 1.3988186908802743e-12
+    },
+    "mcnemar_within_block_vs_exclusion_pgg_c0.08": {
+      "quoted_in": "Section IV-J and Section I",
+      "within_block_only": 36,
+      "other_only": 0,
+      "p_value": 2.9103830456733704e-11
+    },
+    "mcnemar_within_block_vs_conditioning_pgg_c0.04": {
+      "quoted_in": "Section IV-J and Section I",
+      "within_block_only": 60,
+      "other_only": 11,
+      "p_value": 2.633328534504438e-09
+    },
+    "mcnemar_within_block_vs_conditioning_pgg_c0.08": {
+      "quoted_in": "Section IV-J and Section I",
+      "within_block_only": 4,
+      "other_only": 0,
+      "p_value": 0.125
+    },
+    "binom_conditioning_alone_vs_size_public_goods": {
+      "quoted_in": "Section IV-G",
+      "n_significant": 18,
+      "n_pairs": 2000,
+      "p_value": 3.1274125161008506e-24
+    },
+    "binom_conditioning_alone_vs_size_congestion": {
+      "quoted_in": "Section IV-G",
+      "n_significant": 57,
+      "n_pairs": 2000,
+      "p_value": 3.3748891842185593e-06
+    },
+    "fisher_weighted_vs_conditional_derived_partition": {
+      "quoted_in": "Section IV-H",
+      "weighted": "18/200",
+      "conditional": "13/200",
+      "p_value": 0.4549750836452198
+    },
+    "binom_ksg_exclusion_vs_size": {
+      "quoted_in": "Section IV-I",
+      "n_significant": 5,
+      "n_pairs": 40,
+      "p_value": 0.047183283372900425
+    },
+    "binom_ksg_conditioning_vs_size": {
+      "quoted_in": "Section IV-I",
+      "n_significant": 9,
+      "n_pairs": 40,
+      "p_value": 0.0001247823898408752
+    },
+    "binom_ksg_within_block_vs_size": {
+      "quoted_in": "Section IV-I",
+      "n_significant": 4,
+      "n_pairs": 40,
+      "p_value": 0.13636125734589455
+    },
+    "partial_correlation_kpss_vs_fpr_controlling_entropy": {
+      "quoted_in": "Section IV-K",
+      "r": -0.31835911043328063,
+      "degrees_of_freedom": 37,
+      "p_value": 0.048246066425635045
+    }
+  }
+}

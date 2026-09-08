@@ -1,0 +1,269 @@
+{
+  "description": "Detection rate against coupling strength for the ablation, the recommended transient exclusion, and block-conditioned transfer entropy. Coupling 0 is the null control, where any detection is a false positive.",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "rounds": 12000,
+  "burn_in": 8000,
+  "alpha": 0.05,
+  "n_blocks_conditioned": 32,
+  "surrogates_per_pair": 200,
+  "couplings": [
+    0.0,
+    0.01,
+    0.02,
+    0.04,
+    0.08,
+    0.16,
+    0.32
+  ],
+  "results": {
+    "0": {
+      "coupling": 0.0,
+      "mean_te_post_transient_bits": 0.00012556668787302164,
+      "ablation": {
+        "n_significant": 200,
+        "n_pairs": 200,
+        "fraction": 1.0,
+        "seed_sd": 0.0
+      },
+      "recommended": {
+        "n_significant": 9,
+        "n_pairs": 200,
+        "fraction": 0.045,
+        "seed_sd": 0.028382310609877334
+      },
+      "conditioned": {
+        "n_significant": 13,
+        "n_pairs": 200,
+        "fraction": 0.065,
+        "seed_sd": 0.06258327785172862
+      },
+      "within_block": {
+        "n_significant": 6,
+        "n_pairs": 200,
+        "fraction": 0.03,
+        "seed_sd": 0.03496029493900506
+      },
+      "mcnemar_recommended_vs_conditioned": {
+        "b": 5,
+        "c": 9,
+        "n_discordant": 14,
+        "p_value": 0.4239501953125
+      }
+    },
+    "0.01": {
+      "coupling": 0.01,
+      "mean_te_post_transient_bits": 0.00022626949441007898,
+      "ablation": {
+        "n_significant": 200,
+        "n_pairs": 200,
+        "fraction": 1.0,
+        "seed_sd": 0.0
+      },
+      "recommended": {
+        "n_significant": 31,
+        "n_pairs": 200,
+        "fraction": 0.155,
+        "seed_sd": 0.07975657409336932
+      },
+      "conditioned": {
+        "n_significant": 19,
+        "n_pairs": 200,
+        "fraction": 0.095,
+        "seed_sd": 0.08316649966583099
+      },
+      "within_block": {
+        "n_significant": 36,
+        "n_pairs": 200,
+        "fraction": 0.18,
+        "seed_sd": 0.09775252199076785
+      },
+      "mcnemar_recommended_vs_conditioned": {
+        "b": 22,
+        "c": 10,
+        "n_discordant": 32,
+        "p_value": 0.050102459732443094
+      }
+    },
+    "0.02": {
+      "coupling": 0.02,
+      "mean_te_post_transient_bits": 0.0003565138137158188,
+      "ablation": {
+        "n_significant": 200,
+        "n_pairs": 200,
+        "fraction": 1.0,
+        "seed_sd": 0.0
+      },
+      "recommended": {
+        "n_significant": 53,
+        "n_pairs": 200,
+        "fraction": 0.265,
+        "seed_sd": 0.07090682462060882
+      },
+      "conditioned": {
+        "n_significant": 42,
+        "n_pairs": 200,
+        "fraction": 0.21,
+        "seed_sd": 0.06582805886043833
+      },
+      "within_block": {
+        "n_significant": 79,
+        "n_pairs": 200,
+        "fraction": 0.395,
+        "seed_sd": 0.11654755824698058
+      },
+      "mcnemar_recommended_vs_conditioned": {
+        "b": 34,
+        "c": 23,
+        "n_discordant": 57,
+        "p_value": 0.18485048241641844
+      }
+    },
+    "0.04": {
+      "coupling": 0.04,
+      "mean_te_post_transient_bits": 0.0007558135726645846,
+      "ablation": {
+        "n_significant": 200,
+        "n_pairs": 200,
+        "fraction": 1.0,
+        "seed_sd": 0.0
+      },
+      "recommended": {
+        "n_significant": 97,
+        "n_pairs": 200,
+        "fraction": 0.485,
+        "seed_sd": 0.08834905520465715
+      },
+      "conditioned": {
+        "n_significant": 116,
+        "n_pairs": 200,
+        "fraction": 0.58,
+        "seed_sd": 0.07527726527090808
+      },
+      "within_block": {
+        "n_significant": 165,
+        "n_pairs": 200,
+        "fraction": 0.825,
+        "seed_sd": 0.0754615428178118
+      },
+      "mcnemar_recommended_vs_conditioned": {
+        "b": 27,
+        "c": 46,
+        "n_discordant": 73,
+        "p_value": 0.034415913668175036
+      }
+    },
+    "0.08": {
+      "coupling": 0.08,
+      "mean_te_post_transient_bits": 0.001872648872218803,
+      "ablation": {
+        "n_significant": 200,
+        "n_pairs": 200,
+        "fraction": 1.0,
+        "seed_sd": 0.0
+      },
+      "recommended": {
+        "n_significant": 164,
+        "n_pairs": 200,
+        "fraction": 0.82,
+        "seed_sd": 0.0674948557710553
+      },
+      "conditioned": {
+        "n_significant": 196,
+        "n_pairs": 200,
+        "fraction": 0.98,
+        "seed_sd": 0.04830458915396481
+      },
+      "within_block": {
+        "n_significant": 200,
+        "n_pairs": 200,
+        "fraction": 1.0,
+        "seed_sd": 0.0
+      },
+      "mcnemar_recommended_vs_conditioned": {
+        "b": 1,
+        "c": 33,
+        "n_discordant": 34,
+        "p_value": 4.0745362639427185e-09
+      }
+    },
+    "0.16": {
+      "coupling": 0.16,
+      "mean_te_post_transient_bits": 0.0052516697264619805,
+      "ablation": {
+        "n_significant": 200,
+        "n_pairs": 200,
+        "fraction": 1.0,
+        "seed_sd": 0.0
+      },
+      "recommended": {
+        "n_significant": 198,
+        "n_pairs": 200,
+        "fraction": 0.99,
+        "seed_sd": 0.021081851067789214
+      },
+      "conditioned": {
+        "n_significant": 200,
+        "n_pairs": 200,
+        "fraction": 1.0,
+        "seed_sd": 0.0
+      },
+      "within_block": {
+        "n_significant": 200,
+        "n_pairs": 200,
+        "fraction": 1.0,
+        "seed_sd": 0.0
+      },
+      "mcnemar_recommended_vs_conditioned": {
+        "b": 0,
+        "c": 2,
+        "n_discordant": 2,
+        "p_value": 0.5
+      }
+    },
+    "0.32": {
+      "coupling": 0.32,
+      "mean_te_post_transient_bits": 0.014421845148818963,
+      "ablation": {
+        "n_significant": 200,
+        "n_pairs": 200,
+        "fraction": 1.0,
+        "seed_sd": 0.0
+      },
+      "recommended": {
+        "n_significant": 200,
+        "n_pairs": 200,
+        "fraction": 1.0,
+        "seed_sd": 0.0
+      },
+      "conditioned": {
+        "n_significant": 200,
+        "n_pairs": 200,
+        "fraction": 1.0,
+        "seed_sd": 0.0
+      },
+      "within_block": {
+        "n_significant": 200,
+        "n_pairs": 200,
+        "fraction": 1.0,
+        "seed_sd": 0.0
+      },
+      "mcnemar_recommended_vs_conditioned": {
+        "b": 0,
+        "c": 0,
+        "n_discordant": 0,
+        "p_value": 1.0
+      }
+    }
+  }
+}

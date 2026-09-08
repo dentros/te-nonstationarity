@@ -1,0 +1,154 @@
+{
+  "description": "False-positive rate of the within-block surrogate against the number of blocks, over the whole realizable range, plus the KPSS-derived partition which has no knob. Establishes whether 32 sits on a plateau or on a crossing.",
+  "provenance": {
+    "generated_utc": "2026-09-03T00:49:15+00:00",
+    "script": "run_blockcount_sweep.py",
+    "script_sha256_16": "031fd655f12521b6",
+    "gamebrains_commit": "b01cdd7",
+    "libraries": {
+      "python": "3.11.9",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "statsmodels": "0.14.6",
+      "sklearn": "1.9.0",
+      "torch": "2.12.1+cpu"
+    }
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "rounds": 12000,
+  "pairs_per_seed": 20,
+  "surrogates_per_pair": 200,
+  "realized_test_size": 0.04975124378109453,
+  "block_counts": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256
+  ],
+  "results": {
+    "1": {
+      "n_significant": 200,
+      "n_pairs": 200,
+      "fraction": 1.0,
+      "wilson_95": [
+        0.9811546736227335,
+        1.0
+      ],
+      "binom_p_vs_realized_size": 2.2950307874649096e-261
+    },
+    "2": {
+      "n_significant": 200,
+      "n_pairs": 200,
+      "fraction": 1.0,
+      "wilson_95": [
+        0.9811546736227335,
+        1.0
+      ],
+      "binom_p_vs_realized_size": 2.2950307874649096e-261
+    },
+    "4": {
+      "n_significant": 156,
+      "n_pairs": 200,
+      "fraction": 0.78,
+      "wilson_95": [
+        0.7176120008170632,
+        0.8318346164116674
+      ],
+      "binom_p_vs_realized_size": 2.1457564125525225e-160
+    },
+    "8": {
+      "n_significant": 33,
+      "n_pairs": 200,
+      "fraction": 0.165,
+      "wilson_95": [
+        0.11996855328217307,
+        0.2226578153905955
+      ],
+      "binom_p_vs_realized_size": 1.5915788294063173e-09
+    },
+    "16": {
+      "n_significant": 11,
+      "n_pairs": 200,
+      "fraction": 0.055,
+      "wilson_95": [
+        0.030985341703458846,
+        0.09578699877230842
+      ],
+      "binom_p_vs_realized_size": 0.7433187994762964
+    },
+    "32": {
+      "n_significant": 4,
+      "n_pairs": 200,
+      "fraction": 0.02,
+      "wilson_95": [
+        0.0078044264163494685,
+        0.05028708690582645
+      ],
+      "binom_p_vs_realized_size": 0.050178419778730395
+    },
+    "64": {
+      "n_significant": 4,
+      "n_pairs": 200,
+      "fraction": 0.02,
+      "wilson_95": [
+        0.0078044264163494685,
+        0.05028708690582645
+      ],
+      "binom_p_vs_realized_size": 0.050178419778730395
+    },
+    "128": {
+      "n_significant": 6,
+      "n_pairs": 200,
+      "fraction": 0.03,
+      "wilson_95": [
+        0.013820314340111339,
+        0.06389429245451925
+      ],
+      "binom_p_vs_realized_size": 0.2532105369773589
+    },
+    "256": {
+      "n_significant": 6,
+      "n_pairs": 200,
+      "fraction": 0.03,
+      "wilson_95": [
+        0.013820314340111339,
+        0.06389429245451925
+      ],
+      "binom_p_vs_realized_size": 0.2532105369773589
+    },
+    "adaptive": {
+      "n_significant": 5,
+      "n_pairs": 200,
+      "fraction": 0.025,
+      "wilson_95": [
+        0.01072471965176126,
+        0.05717834040664199
+      ],
+      "binom_p_vs_realized_size": 0.13983957147063097,
+      "median_blocks": 13.0
+    }
+  },
+  "settings_at_nominal": [
+    "16",
+    "32",
+    "64",
+    "128",
+    "256"
+  ]
+}

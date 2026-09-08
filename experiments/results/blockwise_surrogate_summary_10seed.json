@@ -1,0 +1,208 @@
+{
+  "description": "Separating the two changes the conditioning arm makes at once: adding a training-time index to the conditioning set, and restricting the surrogate to permute within blocks. Null control, full untrimmed series.",
+  "provenance": {
+    "generated_utc": "2026-09-02T00:22:00+00:00",
+    "script": "-c",
+    "script_sha256_16": "unavailable",
+    "gamebrains_commit": "b01cdd7",
+    "libraries": {
+      "python": "3.11.9",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "statsmodels": "0.14.6",
+      "sklearn": "1.9.0",
+      "torch": "2.12.1+cpu"
+    }
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "rounds": 12000,
+  "n_blocks": 32,
+  "pairs_per_seed": 20,
+  "surrogates_per_pair": 200,
+  "alpha": 0.05,
+  "results": {
+    "public_goods": {
+      "1_uncond_whole": {
+        "conditioned": false,
+        "blockwise_surrogate": false,
+        "n_significant": 200,
+        "n_pairs": 200,
+        "fraction": 1.0,
+        "seed_mean": 1.0,
+        "seed_sd": 0.0,
+        "per_seed_rates": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "2_uncond_blockwise": {
+        "conditioned": false,
+        "blockwise_surrogate": true,
+        "n_significant": 4,
+        "n_pairs": 200,
+        "fraction": 0.02,
+        "seed_mean": 0.02,
+        "seed_sd": 0.025819888974716113,
+        "per_seed_rates": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.05,
+          0.0,
+          0.05,
+          0.05,
+          0.05,
+          0.0
+        ]
+      },
+      "3_cond_whole": {
+        "conditioned": true,
+        "blockwise_surrogate": false,
+        "n_significant": 1,
+        "n_pairs": 200,
+        "fraction": 0.005,
+        "seed_mean": 0.005,
+        "seed_sd": 0.015811388300841896,
+        "per_seed_rates": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.05,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "4_cond_blockwise": {
+        "conditioned": true,
+        "blockwise_surrogate": true,
+        "n_significant": 12,
+        "n_pairs": 200,
+        "fraction": 0.06,
+        "seed_mean": 0.06,
+        "seed_sd": 0.05676462121975467,
+        "per_seed_rates": [
+          0.15,
+          0.1,
+          0.0,
+          0.0,
+          0.05,
+          0.05,
+          0.05,
+          0.0,
+          0.05,
+          0.15
+        ]
+      }
+    },
+    "congestion": {
+      "1_uncond_whole": {
+        "conditioned": false,
+        "blockwise_surrogate": false,
+        "n_significant": 199,
+        "n_pairs": 200,
+        "fraction": 0.995,
+        "seed_mean": 0.9949999999999999,
+        "seed_sd": 0.01581138830084191,
+        "per_seed_rates": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.95,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "2_uncond_blockwise": {
+        "conditioned": false,
+        "blockwise_surrogate": true,
+        "n_significant": 9,
+        "n_pairs": 200,
+        "fraction": 0.045,
+        "seed_mean": 0.045,
+        "seed_sd": 0.04377975178854566,
+        "per_seed_rates": [
+          0.0,
+          0.0,
+          0.05,
+          0.05,
+          0.1,
+          0.1,
+          0.1,
+          0.0,
+          0.05,
+          0.0
+        ]
+      },
+      "3_cond_whole": {
+        "conditioned": true,
+        "blockwise_surrogate": false,
+        "n_significant": 6,
+        "n_pairs": 200,
+        "fraction": 0.03,
+        "seed_mean": 0.03,
+        "seed_sd": 0.06324555320336758,
+        "per_seed_rates": [
+          0.0,
+          0.0,
+          0.05,
+          0.0,
+          0.0,
+          0.2,
+          0.05,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "4_cond_blockwise": {
+        "conditioned": true,
+        "blockwise_surrogate": true,
+        "n_significant": 17,
+        "n_pairs": 200,
+        "fraction": 0.085,
+        "seed_mean": 0.08499999999999999,
+        "seed_sd": 0.05797509043642029,
+        "per_seed_rates": [
+          0.1,
+          0.05,
+          0.05,
+          0.1,
+          0.15,
+          0.2,
+          0.05,
+          0.05,
+          0.0,
+          0.1
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "description": "Null control inside a single run. Drifting agents that never read the observation cannot be influenced, so directed pairs into them are zero by construction while both series carry the schedule's trend.",
+  "provenance": {
+    "generated_utc": "2026-09-03T16:45:17+00:00",
+    "script": "run_within_run_control.py",
+    "script_sha256_16": "f2fe9fdf8eeab545",
+    "gamebrains_commit": "b01cdd7",
+    "libraries": {
+      "python": "3.11.9",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "statsmodels": "0.14.6",
+      "sklearn": "1.9.0",
+      "torch": "2.12.1+cpu"
+    }
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99
+  ],
+  "rounds": 12000,
+  "burn_in": 8000,
+  "n_blocks": 32,
+  "surrogates_per_pair": 200,
+  "realized_test_size": 0.04975124378109453,
+  "mean_marginal_entropy_bits": {
+    "drifter_bits": 0.4682503864505918,
+    "learner_bits": 0.9105858634441497,
+    "alld_bits": 0.0
+  },
+  "results": {
+    "drifter_to_drifter": {
+      "n_pairs": 600,
+      "null_by_construction": true,
+      "ablation": {
+        "n_significant": 600,
+        "n_pairs": 600,
+        "fraction": 1.0,
+        "wilson_95": [
+          0.9936382989862994,
+          1.0000000000000002
+        ],
+        "binom_p_vs_realized_size": 0.0
+      },
+      "excluded": {
+        "n_significant": 21,
+        "n_pairs": 600,
+        "fraction": 0.035,
+        "wilson_95": [
+          0.02300435047600506,
+          0.05291203146673662
+        ],
+        "binom_p_vs_realized_size": 0.10949391079378329
+      },
+      "within_block": {
+        "n_significant": 40,
+        "n_pairs": 600,
+        "fraction": 0.06666666666666667,
+        "wilson_95": [
+          0.04933761840939038,
+          0.0895091891358169
+        ],
+        "binom_p_vs_realized_size": 0.06021209263461258
+      }
+    },
+    "learner_to_drifter": {
+      "n_pairs": 600,
+      "null_by_construction": true,
+      "ablation": {
+        "n_significant": 563,
+        "n_pairs": 600,
+        "fraction": 0.9383333333333334,
+        "wilson_95": [
+          0.9161569372167724,
+          0.9549326382278833
+        ],
+        "binom_p_vs_realized_size": 0.0
+      },
+      "excluded": {
+        "n_significant": 34,
+        "n_pairs": 600,
+        "fraction": 0.056666666666666664,
+        "wilson_95": [
+          0.04083165535330539,
+          0.07814238621217591
+        ],
+        "binom_p_vs_realized_size": 0.45147511118596156
+      },
+      "within_block": {
+        "n_significant": 33,
+        "n_pairs": 600,
+        "fraction": 0.055,
+        "wilson_95": [
+          0.03942813848636001,
+          0.07623377541583364
+        ],
+        "binom_p_vs_realized_size": 0.5116364663578592
+      }
+    },
+    "drifter_to_learner": {
+      "n_pairs": 600,
+      "null_by_construction": false,
+      "ablation": {
+        "n_significant": 585,
+        "n_pairs": 600,
+        "fraction": 0.975,
+        "wilson_95": [
+          0.959164223636837,
+          0.9847921604001473
+        ],
+        "binom_p_vs_realized_size": 0.0
+      },
+      "excluded": {
+        "n_significant": 345,
+        "n_pairs": 600,
+        "fraction": 0.575,
+        "wilson_95": [
+          0.5350910535977134,
+          0.6139546912502314
+        ],
+        "binom_p_vs_realized_size": 9.036390856216993e-280
+      },
+      "within_block": {
+        "n_significant": 259,
+        "n_pairs": 600,
+        "fraction": 0.43166666666666664,
+        "wilson_95": [
+          0.3925930467926713,
+          0.4716097190125345
+        ],
+        "binom_p_vs_realized_size": 4.357767034796204e-169
+      }
+    }
+  }
+}

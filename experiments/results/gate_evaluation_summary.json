@@ -1,0 +1,75 @@
+{
+  "provenance": {
+    "generated_utc": "2026-08-23T18:28:32+00:00",
+    "script": "run_gate_evaluation.py",
+    "script_sha256_16": "79c413ee86c6cfea",
+    "gamebrains_commit": "b01cdd7",
+    "libraries": {
+      "python": "3.11.9",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "statsmodels": "0.14.6",
+      "sklearn": "1.9.0",
+      "torch": "2.12.1+cpu"
+    }
+  },
+  "description": "The recommended stationarity gate applied and measured. Seeds are split by whether every series passes KPSS after transient exclusion; the false-positive rate is reported on each side.",
+  "source": "stationarity_vs_fpr.json",
+  "pairs_per_seed": 20,
+  "results": {
+    "public_goods": {
+      "gate_passes": {
+        "n_seeds": 75,
+        "n_significant": 43,
+        "n_pairs": 1500,
+        "fraction": 0.028666666666666667,
+        "wilson_95": [
+          0.021351416342839408,
+          0.03838989368271835
+        ]
+      },
+      "gate_fails": {
+        "n_seeds": 25,
+        "n_significant": 18,
+        "n_pairs": 500,
+        "fraction": 0.036,
+        "wilson_95": [
+          0.022891060980292723,
+          0.05618432696802776
+        ]
+      },
+      "mannwhitney_pass_lower_than_fail": {
+        "p_value": 0.19029558068212793,
+        "n_pass": 75,
+        "n_fail": 25
+      }
+    },
+    "congestion": {
+      "gate_passes": {
+        "n_seeds": 3,
+        "n_significant": 2,
+        "n_pairs": 60,
+        "fraction": 0.03333333333333333,
+        "wilson_95": [
+          0.00918931925619787,
+          0.11363774274308602
+        ]
+      },
+      "gate_fails": {
+        "n_seeds": 97,
+        "n_significant": 234,
+        "n_pairs": 1940,
+        "fraction": 0.12061855670103093,
+        "wilson_95": [
+          0.10687073820040327,
+          0.135865857770214
+        ]
+      },
+      "mannwhitney_pass_lower_than_fail": {
+        "p_value": 0.021167534525515078,
+        "n_pass": 3,
+        "n_fail": 97
+      }
+    }
+  }
+}

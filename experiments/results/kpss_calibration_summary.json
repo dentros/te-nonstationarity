@@ -1,0 +1,82 @@
+{
+  "description": "Simulated KPSS null for binary series, and the stationarity of the two null-control pools as a candidate explanation for their differing rates.",
+  "provenance": {
+    "generated_utc": "2026-09-01T20:14:07+00:00",
+    "script": "run_kpss_calibration.py",
+    "script_sha256_16": "20c77c5777ee4bb0",
+    "gamebrains_commit": "b01cdd7",
+    "libraries": {
+      "python": "3.11.9",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "statsmodels": "0.14.6",
+      "sklearn": "1.9.0",
+      "torch": "2.12.1+cpu"
+    }
+  },
+  "alpha": 0.05,
+  "window": 4000,
+  "n_sim": 2000,
+  "calibration": [
+    {
+      "p_success": 0.02,
+      "n": 4000,
+      "n_sim": 2000,
+      "empirical_q95": 0.4580019359821618,
+      "asymptotic_crit_5pct": 0.463,
+      "false_rejection_rate_at_asymptotic": 0.0485,
+      "median_stat": 0.12230310258078203
+    },
+    {
+      "p_success": 0.05,
+      "n": 4000,
+      "n_sim": 2000,
+      "empirical_q95": 0.4677507092570517,
+      "asymptotic_crit_5pct": 0.463,
+      "false_rejection_rate_at_asymptotic": 0.0515,
+      "median_stat": 0.12194443464975761
+    },
+    {
+      "p_success": 0.1,
+      "n": 4000,
+      "n_sim": 2000,
+      "empirical_q95": 0.45064126583543607,
+      "asymptotic_crit_5pct": 0.463,
+      "false_rejection_rate_at_asymptotic": 0.0455,
+      "median_stat": 0.11423682972714165
+    },
+    {
+      "p_success": 0.25,
+      "n": 4000,
+      "n_sim": 2000,
+      "empirical_q95": 0.46165581131975647,
+      "asymptotic_crit_5pct": 0.463,
+      "false_rejection_rate_at_asymptotic": 0.05,
+      "median_stat": 0.11895187456542705
+    },
+    {
+      "p_success": 0.5,
+      "n": 4000,
+      "n_sim": 2000,
+      "empirical_q95": 0.4768913081103556,
+      "asymptotic_crit_5pct": 0.463,
+      "false_rejection_rate_at_asymptotic": 0.0555,
+      "median_stat": 0.11787044951117329
+    }
+  ],
+  "mean_false_rejection_rate": 0.0502,
+  "pools": {
+    "six_run": {
+      "stationary_fraction": 0.9566666666666667,
+      "n_series": 600,
+      "fpr": 0.0305
+    },
+    "eight_run": {
+      "stationary_fraction": 0.965625,
+      "n_series": 320,
+      "seeds": 40,
+      "fpr": 0.042
+    }
+  },
+  "verdict": "not consistent: the higher-rate pool is no less stationary"
+}

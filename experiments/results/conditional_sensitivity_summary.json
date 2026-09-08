@@ -1,0 +1,81 @@
+{
+  "provenance": {
+    "generated_utc": "2026-08-23T13:49:58+00:00",
+    "script": "run_conditional_sensitivity.py",
+    "script_sha256_16": "2cc3c567aadffaa4",
+    "gamebrains_commit": "b01cdd7",
+    "libraries": {
+      "python": "3.11.9",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "statsmodels": "0.14.6",
+      "sklearn": "1.9.0",
+      "torch": "2.12.1+cpu"
+    },
+    "raw_data": "conditional_sensitivity_pairs.jsonl"
+  },
+  "description": "Recovery of structurally connected pairs by block-conditioned transfer entropy on the real roster, full untrimmed series. The unconnected column is fixed by construction, since a constant endpoint collapses the surrogate distribution to a point mass and forces p = 1.0; it is not a specificity measurement.",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "rounds": 12000,
+  "alpha": 0.05,
+  "connected_pairs": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ]
+  ],
+  "results": {
+    "1": {
+      "n_blocks": 1,
+      "connected_recovered": 60,
+      "connected_total": 60,
+      "unconnected_flagged": 0,
+      "unconnected_total": 140
+    },
+    "8": {
+      "n_blocks": 8,
+      "connected_recovered": 60,
+      "connected_total": 60,
+      "unconnected_flagged": 0,
+      "unconnected_total": 140
+    },
+    "32": {
+      "n_blocks": 32,
+      "connected_recovered": 60,
+      "connected_total": 60,
+      "unconnected_flagged": 0,
+      "unconnected_total": 140
+    }
+  }
+}
