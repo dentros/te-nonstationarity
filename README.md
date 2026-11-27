@@ -76,6 +76,14 @@ Every quantitative claim in the manuscript is checked mechanically rather than b
   independently written implementations and against `pyinform`.
 - `guard.py` runs all of the above plus its own assertions, in about 11 seconds.
 
+## Authorship
+
+All code in this repository was conceived, designed and implemented by **Nikolaos Al.
+Papadopoulos**, who is its sole author and copyright holder. The co-author of the accompanying
+paper contributed supervision and manuscript review and did not author code. AI coding assistants were used as tools under the author's direction; design, decisions and review are the author's.
+External code contributions are not accepted.
+
 ## Licence
 
-GPL-3.0-or-later, matching GameBrains, which these scripts import.
+Copyright (C) 2026 Nikolaos Al. Papadopoulos. GPL-3.0-or-later, matching GameBrains, which these
+scripts import.
